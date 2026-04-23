@@ -1,0 +1,13 @@
+buzz-vault/
+├── README.md
+├── .gitignore
+├── requirements.txt
+├── vault/
+│   ├── __init__.py
+│   └── vault.py
+├── scripts/
+│   └── test_vault.py
+
+HOME (~)
+└── .buzzvault/
+    └── master.key 🔐
